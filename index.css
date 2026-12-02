@@ -1,16 +1,15 @@
-a:active{
-    color: black;
-}
-
 a:visited{
-    color:red;
+    color: orange;
 }
 a:link{
-    color:teal;
+    color: green;
 }
-h1:hover{
-    color:violet;
+a:active{
+    color:black;
+}
+p:hover{
+    color:red
 }
 input:focus{
-    caret-color: black;
+    background:yellow;
 }
