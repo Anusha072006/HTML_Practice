@@ -1,15 +1,24 @@
-a:visited{
-    color: orange;
+h1{
+ color: crimson;
+ text-align: center;
+ text-transform: uppercase;
+ text-decoration: overline;
+ text-decoration-style:wavy;
+ text-decoration-color: blue;
+ text-shadow: 2px 2px 2px  yellow;   
 }
-a:link{
-    color: green;
+p{
+    text-align:justify;
+    letter-spacing: 2px;
+    word-spacing: 5px;
 }
-a:active{
-    color:black;
+input{
+    text-overflow: ellipsis;
 }
-p:hover{
-    color:red
+section{
+    height:300px;
+    width:300px;
+    border: 1px solid black;
+    word-break: break-all;
 }
-input:focus{
-    background:yellow;
-}
+
