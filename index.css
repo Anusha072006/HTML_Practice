@@ -1,27 +1,8 @@
- section{
-    height: 100vh;
-    width:100vw;
-    background: red;
-} */
-
- section{
-    height: 100vh;
-    width:100vw;
-    background: linear-gradient( 45deg, green,orange,pink,yellow,purple);
-} 
-
- section{
-    height: 100vh;
-    width:100%;
-    background: radial-gradient(circle,orange,white, green); 
+h1{
+    border-bottom:  10px solid black;
+    border-top: 5px dashed red;
+    border-left: 10px dotted blue;
+    border-right: 10px double green;;
+    padding:10px 5px 2px 1px;
+    margin:100px 50px 25px 10px;
 }
-section{
-    height: 100vh;
-    width:100%;
-    background: url("https://assets.cntraveller.in/photos/60ba20ed253686a607d32740/1:1/w_3600,h_3600,c_limit/MADI_Spa_01.jpg");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-} 
-
-
