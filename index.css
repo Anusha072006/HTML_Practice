@@ -1,31 +1,51 @@
-div{
-    text-align: center;
-    font-size: 50px;
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    line-height: 80px;
     background: black;
     color: white;
-    display: block;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: sticky;
+    top: 0;
 }
 
-@media screen and (max-width:375px) {
-    #Mobile{
+.checked,#check{
+    display: none;
+}
+
+.list{
+    display: flex;
+    list-style: none;
+}
+
+.list li a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+  
+}
+
+
+@media screen and (max-width:800px) {
+    .list{
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 80px;
+        left: 100%;
+        width: 100%;
+        height: 100vh;
+        background: linear-gradient(teal,black);
+    }
+    .checked{
         display: block;
     }
-}
-
-@media (min-width:376px) and (max-width:750px) {
-    #Tab{
-        display: block;
-    }
-}
-
-@media (min-width:751px) and (max-width:1050px) {
-    #Laptop{
-        display: block;
-    }
-}
-
-@media (min-width:1051px) and (max-width:1450px) {
-    #Fullscreen{
-        display: block;
+    #check:checked~ul{
+        left: 70%;
     }
 }
