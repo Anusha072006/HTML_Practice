@@ -1,51 +1,28 @@
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
-nav{
-    line-height: 80px;
-    background: black;
-    color: white;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    position: sticky;
-    top: 0;
-}
-
-.checked,#check{
-    display: none;
-}
-
-.list{
-    display: flex;
-    list-style: none;
-}
-
-.list li a{
-    text-decoration: none;
-    color: white;
-    padding: 10px;
-  
+div{
+    height: 300px;
+    width: 300px;
+    background: red;
 }
 
 
-@media screen and (max-width:800px) {
-    .list{
-        display: flex;
-        flex-direction: column;
-        position: fixed;
-        top: 80px;
-        left: 100%;
-        width: 100%;
-        height: 100vh;
-        background: linear-gradient(teal,black);
-    }
-    .checked{
-        display: block;
-    }
-    #check:checked~ul{
-        left: 70%;
-    }
+/* Rotate clock wise or anticlock wise direction */
+/* div:hover{
+    transform: rotate(45deg);
+} */
+
+
+/* Increase or decrease size of an element */
+/* div:hover{
+    transform: scale(1.5);
+} */
+
+
+/* Change angle of an element */
+/* div:hover{
+    transform: skew(20deg);
+} */
+
+/* Change position of an element */
+div:hover{
+    transform: translate(40px,40px);
 }
