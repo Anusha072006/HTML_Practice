@@ -1,28 +1,16 @@
 div{
-    height: 300px;
-    width: 300px;
-    background: red;
+    height: 250px;
+    width: 50px;
+    border-right: 50px solid red;
+    border-left: 50px solid red;
 }
 
-
-/* Rotate clock wise or anticlock wise direction */
-/* div:hover{
-    transform: rotate(45deg);
-} */
-
-
-/* Increase or decrease size of an element */
-/* div:hover{
-    transform: scale(1.5);
-} */
-
-
-/* Change angle of an element */
-/* div:hover{
-    transform: skew(20deg);
-} */
-
-/* Change position of an element */
-div:hover{
-    transform: translate(40px,40px);
+div::before{
+    content: "";
+    height: 100%;
+    width: 100%;
+    background: red;
+    display: block;
+    transform: skew(22deg);
+    box-shadow: 0 0 20px black;
 }
