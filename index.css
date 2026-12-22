@@ -1,16 +1,12 @@
 div{
     height: 250px;
-    width: 50px;
-    border-right: 50px solid red;
-    border-left: 50px solid red;
+    width: 250px;
+    background: red;
+    transition-delay: 3s;
+    transition-duration: 10s;
+    transition-timing-function: ease-in-out;
 }
 
-div::before{
-    content: "";
-    height: 100%;
-    width: 100%;
-    background: red;
-    display: block;
-    transform: skew(22deg);
-    box-shadow: 0 0 20px black;
+div:hover{
+    transform: rotate(3600deg);
 }
