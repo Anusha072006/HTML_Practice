@@ -2,74 +2,24 @@ section{
     height: 100px;
     width: 100%;
     background-color: black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    color: white;
+    font-size: 100px;
+    text-align: center;
+    font-weight: bolder;
+    -webkit-box-reflect: below 1px linear-gradient(transparent,black);
 }
 
-div{
-    height: 80px;
-    width: 5px;
-    background: linear-gradient(red,blue);
-    margin: 10px;
+span{
+    display: inline-block;
     animation: wave 1s linear infinite;
-    border-radius: 10px;
+    animation-delay: calc(0.1s*var(--item));
 }
-
-.wave:nth-child(2){
-    animation-delay: 0.1s;
-}
-
-
-.wave:nth-child(3){
-    animation-delay: 0.2s;
-}
-
-
-
-.wave:nth-child(4){
-    animation-delay: 0.3s;
-}
-
-
-.wave:nth-child(5){
-    animation-delay: 0.4s;
-}
-
-
-.wave:nth-child(6){
-    animation-delay: 0.5s;
-}
-
-
-.wave:nth-child(7){
-    animation-delay: 0.6s;
-}
-
-
-.wave:nth-child(8){
-    animation-delay: 0.7s;
-}
-
-
-.wave:nth-child(9){
-    animation-delay: 0.8s;
-}
-
-
-.wave:nth-child(10){
-    animation-delay: 0.9s;
-}
-
 
 @keyframes wave {
     0%{
-        transform: scale(0);
+        transform: translateY(-20px);
     }
     50%{
-        transform: scale(1);
-    }
-    100%{
-        transform: scale(0);
+        transform: translateY(0px);
     }
 }
