@@ -1,25 +1,7 @@
-section{
-    height: 100px;
-    width: 100%;
-    background-color: black;
-    color: white;
-    font-size: 100px;
-    text-align: center;
-    font-weight: bolder;
-    -webkit-box-reflect: below 1px linear-gradient(transparent,black);
-}
+/* #box2{
+    display: none;
+} */
 
-span{
-    display: inline-block;
-    animation: wave 1s linear infinite;
-    animation-delay: calc(0.1s*var(--item));
-}
-
-@keyframes wave {
-    0%{
-        transform: translateY(-20px);
-    }
-    50%{
-        transform: translateY(0px);
-    }
+#box2{
+    visibility: hidden;
 }
