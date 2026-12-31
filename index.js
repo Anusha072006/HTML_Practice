@@ -1,8 +1,4 @@
-console.log("Anusha")
-console.info("Anusha")
-console.error("Error")
-console.warn("Warning")
-alert("alert")
-confirm("confirm")
-document.write("welcome to js")
-document.writeln(" Welcome to html")
+"use strict"
+
+let a=10;
+console.log(a);
